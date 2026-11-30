@@ -270,6 +270,18 @@ export default function Membership() {
                       <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
                       <span>Up to 8 shooters</span>
                     </li>
+                    <li className="flex items-start gap-3">
+                      <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
+                      <span>2 hours of instruction per membership</span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
+                      <span>2 included Wild Side hunts each year. Unused hunts do not roll over.</span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
+                      <span>Clays at $0.45, or $0.40 on a 1,000-clay bulk buy</span>
+                    </li>
                   </ul>
                 </div>
                 <div className="p-6 pt-0">
@@ -320,6 +332,18 @@ export default function Membership() {
                     <li className="flex items-start gap-3">
                       <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
                       <span>Up to 16 shooters</span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
+                      <span>2 hours of instruction per membership</span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
+                      <span>4 included Wild Side hunts each year. Unused hunts do not roll over.</span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
+                      <span>Clays at $0.45, or $0.40 on a 1,000-clay bulk buy</span>
                     </li>
                     <li className="flex items-start gap-3">
                       <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
@@ -515,8 +539,44 @@ export default function Membership() {
               The Wild Side
             </h2>
             <p className="text-[#f5f2ec]/85 max-w-2xl mx-auto mb-8">
-              Membership grants access to our wild side. Prime and Corporate members get to see what lies beyond the courses.
+              The Wild Side is members only. Prime includes 2 hunts a year, and Corporate includes 4. Unused hunts do not roll over. Every hunt is booked in advance, and there is no open access.
             </p>
+            <div className="max-w-2xl mx-auto mb-8 text-left bg-[#f5f2ec]/5 border border-[#f5f2ec]/15 rounded-lg p-6 md:p-8">
+              <h3
+                className="text-xl md:text-2xl text-[#f5f2ec] mb-2 text-center"
+                style={{ fontFamily: "var(--font-heading), serif" }}
+              >
+                Member Hunt Rates
+              </h3>
+              <p className="text-[#f5f2ec]/80 text-sm text-center mb-6">
+                These rates apply to hunts beyond those included with membership.
+              </p>
+              <ul className="space-y-3 text-[#f5f2ec]/90">
+                <li className="flex items-start gap-3">
+                  <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
+                  <span>Deer stand: $200 for a half-day sit, or $350 for both sits</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
+                  <span>Duck blind: $150 per gun, with a 2-gun minimum</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
+                  <span>Dove: $150 per gun. A guest gun is $200</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
+                  <span>Guided &ldquo;Explore the Wild Side&rdquo;: $350 for a half day, or $600 for a full day</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
+                  <span>Guest hunter with a member: $100</span>
+                </li>
+              </ul>
+              <p className="text-[#f5f2ec]/80 text-sm text-center mt-6">
+                Contact us to book a hunt.
+              </p>
+            </div>
             <div className="rounded-lg overflow-hidden bg-black aspect-video max-w-4xl mx-auto">
               <video
                 autoPlay
@@ -533,8 +593,15 @@ export default function Membership() {
             </div>
             <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="/join"
+                href="/contact"
                 className="inline-block bg-[#a75235] text-[#f5f2ec] px-8 py-3 font-semibold tracking-wide hover:bg-[#f5f2ec] hover:text-[#162838] transition-colors rounded-lg"
+                style={{ fontFamily: "var(--font-heading), serif" }}
+              >
+                Contact Us
+              </a>
+              <a
+                href="/join"
+                className="inline-block border-2 border-[#f5f2ec] text-[#f5f2ec] px-8 py-[10px] font-semibold tracking-wide hover:bg-[#f5f2ec] hover:text-[#162838] transition-colors rounded-lg"
                 style={{ fontFamily: "var(--font-heading), serif" }}
               >
                 Become a Member
