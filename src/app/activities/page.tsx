@@ -348,7 +348,8 @@ export default function Activities() {
                   >
                     Private Lesson
                   </h3>
-                  <p className="text-2xl text-[#162838] font-semibold">$150</p>
+                  <p className="text-2xl text-[#162838] font-semibold mb-3">$150</p>
+                  <p className="text-[#a75235] text-sm tracking-[0.2em] uppercase">1 hour</p>
                 </div>
 
                 <div className="bg-white rounded-lg shadow-sm border border-[#e8e4dc] p-7 md:p-9 flex flex-col">
@@ -358,7 +359,8 @@ export default function Activities() {
                   >
                     Semi-Private Lesson
                   </h3>
-                  <p className="text-2xl text-[#162838] font-semibold">$100 per person</p>
+                  <p className="text-2xl text-[#162838] font-semibold mb-3">$100 per person</p>
+                  <p className="text-[#a75235] text-sm tracking-[0.2em] uppercase">1 hour</p>
                 </div>
 
                 <div className="bg-white rounded-lg shadow-sm border border-[#e8e4dc] p-7 md:p-9 flex flex-col">
