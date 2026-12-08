@@ -381,7 +381,8 @@ export default function Activities() {
                   >
                     Youth Lesson
                   </h3>
-                  <p className="text-2xl text-[#162838] font-semibold">$75</p>
+                  <p className="text-2xl text-[#162838] font-semibold mb-3">$75</p>
+                  <p className="text-[#a75235] text-sm tracking-[0.2em] uppercase">1 hour, ages 10 and up</p>
                 </div>
               </div>
 
