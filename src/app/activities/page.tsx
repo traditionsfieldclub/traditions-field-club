@@ -221,7 +221,7 @@ export default function Activities() {
         <section
           id="lessons"
           ref={(el) => { sectionRefs.current["lessons"] = el; }}
-          className="pt-8 pb-8 md:pt-8 md:pb-24 lg:pt-12 lg:pb-12 bg-[#f5f2ec] scroll-mt-32 overflow-hidden"
+          className="pt-8 pb-16 md:pt-8 md:pb-24 lg:pt-12 lg:pb-24 bg-[#f5f2ec] scroll-mt-32 overflow-hidden"
         >
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
@@ -315,6 +315,138 @@ export default function Activities() {
                 {/* Decorative accent */}
                 <div className="hidden sm:block absolute -bottom-4 -left-4 w-32 h-32 bg-[#a75235]/10 rounded-lg -z-10"></div>
                 <div className="hidden sm:block absolute -top-4 -right-4 w-24 h-24 bg-[#4d5c47]/10 rounded-lg -z-10"></div>
+              </div>
+            </div>
+
+            {/* Lesson Rates */}
+            <div
+              className={`mt-12 md:mt-16 transition-all duration-500 ease-out delay-100 ${
+                isVisible("lessons")
+                  ? "opacity-100 translate-y-0"
+                  : "opacity-0 translate-y-3"
+              }`}
+            >
+              <div className="text-center mb-8">
+                <div className="flex items-center justify-center gap-4 mb-4">
+                  <span className="h-[1px] w-12 md:w-20 bg-[#162838]/20"></span>
+                  <span className="text-[#a75235] text-sm tracking-[0.3em] uppercase">Lesson Rates</span>
+                  <span className="h-[1px] w-12 md:w-20 bg-[#162838]/20"></span>
+                </div>
+                <h3
+                  className="text-2xl md:text-3xl text-[#162838]"
+                  style={{ fontFamily: "var(--font-heading), serif" }}
+                >
+                  Open to Members and Non-Members
+                </h3>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="bg-white rounded-lg shadow-sm border border-[#e8e4dc] p-7 md:p-9 flex flex-col">
+                  <h3
+                    className="text-2xl md:text-3xl text-[#162838] mb-3"
+                    style={{ fontFamily: "var(--font-heading), serif" }}
+                  >
+                    Private Lesson
+                  </h3>
+                  <p className="text-2xl text-[#162838] font-semibold mb-3">$150</p>
+                  <p className="text-[#a75235] text-sm tracking-[0.2em] uppercase">1 hour</p>
+                </div>
+
+                <div className="bg-white rounded-lg shadow-sm border border-[#e8e4dc] p-7 md:p-9 flex flex-col">
+                  <h3
+                    className="text-2xl md:text-3xl text-[#162838] mb-3"
+                    style={{ fontFamily: "var(--font-heading), serif" }}
+                  >
+                    Semi-Private Lesson
+                  </h3>
+                  <p className="text-2xl text-[#162838] font-semibold mb-3">$100 per person</p>
+                  <p className="text-[#a75235] text-sm tracking-[0.2em] uppercase">1 hour</p>
+                </div>
+
+                <div className="bg-white rounded-lg shadow-sm border border-[#e8e4dc] p-7 md:p-9 flex flex-col">
+                  <h3
+                    className="text-2xl md:text-3xl text-[#162838] mb-3"
+                    style={{ fontFamily: "var(--font-heading), serif" }}
+                  >
+                    Group Clinic
+                  </h3>
+                  <p className="text-2xl text-[#162838] font-semibold mb-3">$150 per person</p>
+                  <p className="text-[#a75235] text-sm tracking-[0.2em] uppercase">2 hours, 3 to 6 shooters</p>
+                </div>
+
+                <div className="bg-white rounded-lg shadow-sm border border-[#e8e4dc] p-7 md:p-9 flex flex-col">
+                  <h3
+                    className="text-2xl md:text-3xl text-[#162838] mb-3"
+                    style={{ fontFamily: "var(--font-heading), serif" }}
+                  >
+                    Youth Lesson
+                  </h3>
+                  <p className="text-2xl text-[#162838] font-semibold">$75</p>
+                </div>
+              </div>
+
+              <div className="mt-8 bg-white rounded-lg shadow-sm border border-[#e8e4dc] p-7 md:p-9">
+                <div className="text-center mb-6">
+                  <div className="flex items-center justify-center gap-4 mb-3">
+                    <span className="h-[1px] w-12 md:w-20 bg-[#162838]/20"></span>
+                    <span className="text-[#a75235] text-sm tracking-[0.3em] uppercase">Lesson Add-Ons</span>
+                    <span className="h-[1px] w-12 md:w-20 bg-[#162838]/20"></span>
+                  </div>
+                  <p className="text-[#333333] leading-relaxed max-w-2xl mx-auto">
+                    Lesson rates are for instruction only. Targets, shells, and gun rental are extra.
+                  </p>
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 text-center md:text-left">
+                  <div>
+                    <h3
+                      className="text-xl text-[#162838] mb-3"
+                      style={{ fontFamily: "var(--font-heading), serif" }}
+                    >
+                      Targets
+                    </h3>
+                    <p className="text-[#333333] leading-relaxed mb-2">Non-members: $0.60 a target</p>
+                    <p className="text-[#333333] leading-relaxed">Members: $0.45 a target</p>
+                  </div>
+                  <div>
+                    <h3
+                      className="text-xl text-[#162838] mb-3"
+                      style={{ fontFamily: "var(--font-heading), serif" }}
+                    >
+                      Shells
+                    </h3>
+                    <p className="text-[#333333] leading-relaxed mb-2">$14 a box</p>
+                    <p className="text-[#333333] leading-relaxed">Members and<br className="md:hidden" /> non-members pay the same</p>
+                  </div>
+                  <div>
+                    <h3
+                      className="text-xl text-[#162838] mb-3"
+                      style={{ fontFamily: "var(--font-heading), serif" }}
+                    >
+                      Gun Rental
+                    </h3>
+                    <p className="text-[#333333] leading-relaxed mb-2">Non-members: $30</p>
+                    <p className="text-[#333333] leading-relaxed">Members: $20</p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mt-10 text-center">
+                <h3
+                  className="text-xl md:text-2xl text-[#162838] mb-3"
+                  style={{ fontFamily: "var(--font-heading), serif" }}
+                >
+                  Schedule a Lesson
+                </h3>
+                <p className="text-[#333333] leading-relaxed max-w-2xl mx-auto mb-6">
+                  Send us a request with the lesson you want and the days that work for you, and we will get back to you to set a time.
+                </p>
+                <Link
+                  href="/contact?topic=lessons"
+                  className="inline-block bg-[#a75235] text-[#f5f2ec] px-8 py-3 font-semibold tracking-wide hover:bg-[#162838] transition-colors rounded-lg"
+                  style={{ fontFamily: "var(--font-heading), serif" }}
+                >
+                  Request a Lesson
+                </Link>
               </div>
             </div>
           </div>
