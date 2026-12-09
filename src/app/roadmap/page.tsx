@@ -454,9 +454,6 @@ export default function Roadmap() {
                   className="object-cover object-[center_70%]"
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
-                <div className="absolute inset-0 flex items-end justify-center pb-4">
-                  <span className="text-white text-sm font-semibold tracking-[0.3em] uppercase">Coming Soon</span>
-                </div>
               </div>
             </div>
           </div>
