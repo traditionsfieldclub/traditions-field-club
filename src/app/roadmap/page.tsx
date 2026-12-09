@@ -433,9 +433,9 @@ export default function Roadmap() {
                   Phase 4: Recreation
                 </h2>
                 <p className="text-[#333333] leading-relaxed mb-6">
-                  Long-term, we&apos;re envisioning a full outdoor recreation destination: trails,
-                  farm-based activities, and ways to stay active outdoors, for members and their
-                  families to enjoy for years to come.
+                  Some traditions are older than the shotgun. Phase 4 brings horses home to Traditions,
+                  with equestrian facilities, trail rides and private instruction, plus a farm build-out
+                  that roots members and their families in this land for generations.
                 </p>
                 <ul className="space-y-3 text-[#333333]">
                   <li className="flex items-start gap-3">
