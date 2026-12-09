@@ -361,7 +361,7 @@ export default function Roadmap() {
               >
                 <div className="flex items-center gap-4 mb-3">
                   <span className="h-[1px] w-8 md:w-12 bg-[#a75235]"></span>
-                  <span className="text-[#a75235] text-sm tracking-[0.3em] uppercase">Future Vision</span>
+                  <span className="text-[#a75235] text-sm tracking-[0.3em] uppercase">Open Now</span>
                 </div>
                 <div className="flex items-center gap-4 mb-4">
                   <span className="bg-[#162838] text-[#f5f2ec] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">

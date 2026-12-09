@@ -559,31 +559,6 @@ export default function Activities() {
           </div>
         </section>
 
-        {/* Full-Width Image Break */}
-        <section
-          id="imagebreak"
-          ref={(el) => { sectionRefs.current["imagebreak"] = el; }}
-          className="relative h-[300px] md:h-[400px]"
-        >
-          <div
-            className="absolute inset-0 bg-[#162838]"
-          ></div>
-          <div className="absolute inset-0 flex items-center justify-center">
-            <div className="text-center px-4">
-              <p
-                className={`text-[#f5f2ec]/70 text-lg min-[375px]:text-xl md:text-2xl tracking-wide uppercase transition-all duration-500 ease-out ${
-                  isVisible("imagebreak")
-                    ? "opacity-100 translate-y-0"
-                    : "opacity-0 translate-y-3"
-                }`}
-                style={{ fontFamily: "var(--font-heading), serif" }}
-              >
-                What&apos;s Next
-              </p>
-            </div>
-          </div>
-        </section>
-
         {/* Wild Side Section - Image Left */}
         <section
           id="wild-side"
