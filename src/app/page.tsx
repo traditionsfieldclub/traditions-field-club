@@ -545,7 +545,7 @@ export default function Home() {
                 { phase: "Phase 1", title: "Foundation", status: "Complete", desc: "2 sporting clays courses" },
                 { phase: "Phase 2", title: "Pavilion", status: "In Progress", desc: "Restrooms with showers, kitchen, shop\nFamily hangout space" },
                 { phase: "Phase 3", title: "Your Wild Side", status: "Now Open", desc: "Deer stands, food plots, duck blinds\nQuail grounds and guided bird hunts" },
-                { phase: "Phase 4", title: "Recreation", status: "Future", desc: "Farm build-out, hiking, outdoor recreation\nEquestrian center, trail rides, private riding instruction" },
+                { phase: "Phase 4", title: "Recreation", status: "Future", desc: "Equestrian facilities, trail rides, private instruction\nFarm build-out" },
               ].map((item, index) => (
                 <div
                   key={item.phase}
