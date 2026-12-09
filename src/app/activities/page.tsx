@@ -102,7 +102,7 @@ export default function Activities() {
                 href="#wild-side"
                 className="px-5 py-2 rounded-full border-2 border-[#a75235] text-[#a75235] text-sm font-semibold uppercase tracking-wide hover:bg-[#a75235] hover:text-[#f5f2ec] transition-colors"
               >
-                Coming Soon
+                Now Open
               </a>
               <a
                 href="#future"
@@ -559,31 +559,6 @@ export default function Activities() {
           </div>
         </section>
 
-        {/* Full-Width Image Break */}
-        <section
-          id="imagebreak"
-          ref={(el) => { sectionRefs.current["imagebreak"] = el; }}
-          className="relative h-[300px] md:h-[400px]"
-        >
-          <div
-            className="absolute inset-0 bg-[#162838]"
-          ></div>
-          <div className="absolute inset-0 flex items-center justify-center">
-            <div className="text-center px-4">
-              <p
-                className={`text-[#f5f2ec]/70 text-lg min-[375px]:text-xl md:text-2xl tracking-wide uppercase transition-all duration-500 ease-out ${
-                  isVisible("imagebreak")
-                    ? "opacity-100 translate-y-0"
-                    : "opacity-0 translate-y-3"
-                }`}
-                style={{ fontFamily: "var(--font-heading), serif" }}
-              >
-                What&apos;s Next
-              </p>
-            </div>
-          </div>
-        </section>
-
         {/* Wild Side Section - Image Left */}
         <section
           id="wild-side"
@@ -593,7 +568,7 @@ export default function Activities() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex items-center justify-center gap-4 mb-10">
               <span className="h-[1px] w-12 md:w-20 bg-[#162838]/20"></span>
-              <span className="text-[#a75235] text-sm font-bold tracking-[0.3em] uppercase">Coming Soon</span>
+              <span className="text-[#a75235] text-sm font-bold tracking-[0.3em] uppercase">Now Open</span>
               <span className="h-[1px] w-12 md:w-20 bg-[#162838]/20"></span>
             </div>
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
@@ -614,7 +589,7 @@ export default function Activities() {
                     sizes="(max-width: 768px) 100vw, 50vw"
                   />
                   <div className="absolute inset-0 flex items-end justify-center pb-4">
-                    <span className="text-white text-sm font-semibold tracking-[0.3em] uppercase">Coming Soon</span>
+                    <span className="text-white text-sm font-semibold tracking-[0.3em] uppercase">Now Open</span>
                   </div>
                 </div>
                 {/* Decorative accent */}
