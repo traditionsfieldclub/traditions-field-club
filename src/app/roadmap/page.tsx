@@ -346,7 +346,7 @@ export default function Roadmap() {
                     sizes="(max-width: 768px) 100vw, 50vw"
                   />
                   <div className="absolute inset-0 flex items-end justify-center pb-4">
-                    <span className="text-white text-sm font-semibold tracking-[0.3em] uppercase">Coming Soon</span>
+                    <span className="text-white text-sm font-semibold tracking-[0.3em] uppercase">Now Open</span>
                   </div>
                 </div>
               </div>
@@ -365,7 +365,7 @@ export default function Roadmap() {
                 </div>
                 <div className="flex items-center gap-4 mb-4">
                   <span className="bg-[#162838] text-[#f5f2ec] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
-                    Coming Soon
+                    Now Open
                   </span>
                 </div>
                 <h2
