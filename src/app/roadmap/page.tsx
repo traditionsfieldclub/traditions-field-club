@@ -430,31 +430,13 @@ export default function Roadmap() {
                   className="text-3xl md:text-4xl text-[#162838] mb-6"
                   style={{ fontFamily: "var(--font-heading), serif" }}
                 >
-                  Phase 4: Recreation
+                  Phase 4: Equestrian &amp; Farm
                 </h2>
                 <p className="text-[#333333] leading-relaxed mb-6">
-                  Long-term, we&apos;re envisioning a full outdoor recreation destination: trails,
-                  farm-based activities, and ways to stay active outdoors, for members and their
-                  families to enjoy for years to come.
+                  Some traditions are older than the shotgun. Phase 4 brings horses home to Traditions,
+                  with equestrian facilities, trail rides and private instruction, plus a farm build-out
+                  that roots members and their families in this land for generations.
                 </p>
-                <ul className="space-y-3 text-[#333333]">
-                  <li className="flex items-start gap-3">
-                    <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
-                    <span>Farm build-out</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
-                    <span>Hiking and walking trails</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
-                    <span>Outdoor fitness opportunities</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
-                    <span>Additional recreational amenities as the vision grows</span>
-                  </li>
-                </ul>
               </div>
 
               {/* Phase 4 Image */}
@@ -466,15 +448,12 @@ export default function Roadmap() {
                 }`}
               >
                 <FadeImage
-                  src="/images/recreation_hiking_trail_group.webp"
-                  alt="Teens walking a pine trail at Traditions with shotguns carried safely"
+                  src="/images/phase4_equestrian_horse_logo.webp"
+                  alt="A chestnut horse grazing between tall pine trees, with the Traditions Field Club logo"
                   fill
                   className="object-cover object-[center_70%]"
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
-                <div className="absolute inset-0 flex items-end justify-center pb-4">
-                  <span className="text-white text-sm font-semibold tracking-[0.3em] uppercase">Coming Soon</span>
-                </div>
               </div>
             </div>
           </div>
