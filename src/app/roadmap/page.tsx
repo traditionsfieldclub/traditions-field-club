@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import Header from "@/components/Header";
 import AnnouncementBar from "@/components/AnnouncementBar";
 import Footer from "@/components/Footer";
@@ -437,6 +438,13 @@ export default function Roadmap() {
                   with equestrian facilities, trail rides and private instruction, plus a farm build-out
                   that roots members and their families in this land for generations.
                 </p>
+                <Link
+                  href="/trail-rides"
+                  className="inline-block text-[#a75235] font-semibold tracking-wide border-b border-[#a75235]/40 pb-1 hover:border-[#a75235] transition-colors"
+                  style={{ fontFamily: "var(--font-heading), serif" }}
+                >
+                  Trail Rides at Traditions &rarr;
+                </Link>
               </div>
 
               {/* Phase 4 Image */}
