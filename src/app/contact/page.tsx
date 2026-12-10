@@ -26,7 +26,7 @@ function ContactContent() {
   // Pre-fill topic from URL param (e.g. /contact?topic=membership)
   useEffect(() => {
     const topic = searchParams.get("topic");
-    const validTopics = ["membership", "lessons", "partnerships", "general", "scheduling", "other"];
+    const validTopics = ["membership", "lessons", "trail-rides", "private-equestrian-lessons", "partnerships", "general", "scheduling", "other"];
     if (topic && validTopics.includes(topic)) {
       setFormData((prev) => ({ ...prev, topic }));
     }
@@ -441,7 +441,9 @@ function ContactContent() {
                     >
                       <option value="">Select a topic...</option>
                       <option value="membership">Membership Inquiry</option>
-                      <option value="lessons">Lessons</option>
+                      <option value="lessons">Shooting Lessons</option>
+                      <option value="trail-rides">Trail Rides</option>
+                      <option value="private-equestrian-lessons">Private Equestrian Lessons</option>
                       <option value="partnerships">Partnerships</option>
                       <option value="general">General Inquiry</option>
                       <option value="scheduling">Scheduling / Group Events</option>

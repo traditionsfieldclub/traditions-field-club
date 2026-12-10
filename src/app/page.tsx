@@ -44,6 +44,66 @@ export default function Home() {
         {/* Hero Section with Video */}
         <VideoHero />
 
+        {/* Trail Rides Teaser */}
+        <section
+          id="trail-rides"
+          ref={(el) => { sectionRefs.current["trail-rides"] = el; }}
+          className="py-16 md:py-24 bg-white overflow-hidden"
+        >
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+              {/* Horse Image */}
+              <div
+                className={`relative aspect-[5/4] transition-all duration-500 ease-out ${
+                  isVisible("trail-rides")
+                    ? "opacity-100 translate-y-0"
+                    : "opacity-0 translate-y-3"
+                }`}
+              >
+                <div className="absolute inset-0 rounded-lg overflow-hidden">
+                  <FadeImage
+                    src="/images/trail_rides_sunset_pov.webp"
+                    alt="View from the saddle over a palomino's ears and mane, following a rider in a Traditions jacket down a sandy lane toward the sunset"
+                    fill
+                    className="object-cover object-bottom"
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                  />
+                </div>
+              </div>
+
+              {/* Content */}
+              <div
+                className={`transition-all duration-500 ease-out delay-100 ${
+                  isVisible("trail-rides")
+                    ? "opacity-100 translate-y-0"
+                    : "opacity-0 translate-y-3"
+                }`}
+              >
+                <div className="flex items-center gap-4 mb-4">
+                  <span className="h-[1px] w-8 md:w-12 bg-[#a75235]"></span>
+                  <span className="text-[#a75235] text-sm tracking-[0.3em] uppercase">The Dream</span>
+                </div>
+                <h2
+                  className="text-3xl md:text-4xl lg:text-5xl text-[#162838] mb-6"
+                  style={{ fontFamily: "var(--font-heading), serif" }}
+                >
+                  Trail Rides at Traditions
+                </h2>
+                <p className="text-lg text-[#333333] leading-relaxed mb-8">
+                  Ride our 410 acres through quiet woods and trails by the Little Salkehatchie River.
+                </p>
+                <Link
+                  href="/trail-rides"
+                  className="inline-block bg-[#a75235] text-[#f5f2ec] px-8 py-3 font-semibold tracking-wide hover:bg-[#162838] transition-colors rounded-lg"
+                  style={{ fontFamily: "var(--font-heading), serif" }}
+                >
+                  Learn More
+                </Link>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Riverside Feature */}
         <section id="riverside" className="py-16 md:py-24 bg-[#f5f2ec] overflow-hidden">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
