@@ -138,7 +138,13 @@ export async function POST(req: NextRequest) {
     }
 
     // 8. Validate topic is an expected value
-    const VALID_TOPICS = ["membership", "lessons", "partnerships", "general", "scheduling", "other"];
+    const VALID_TOPICS = ["membership", "lessons", "trail-rides", "private-equestrian-lessons", "partnerships", "general", "scheduling", "other"];
+    // Readable labels for the new equestrian topics in the notification; existing topics keep their current wording.
+    const TOPIC_LABELS: Record<string, string> = {
+      "trail-rides": "Trail Rides",
+      "private-equestrian-lessons": "Private Equestrian Lessons",
+    };
+    const topicLabel = TOPIC_LABELS[topic] || topic;
     if (!VALID_TOPICS.includes(topic)) {
       return NextResponse.json({ error: "Invalid topic" }, { status: 400 });
     }
@@ -158,7 +164,7 @@ export async function POST(req: NextRequest) {
             lastName.trim(),
             email.trim(),
             phone.trim(),
-            topic,
+            topicLabel,
             (message || "").trim(),
           ],
         }),
@@ -173,14 +179,14 @@ export async function POST(req: NextRequest) {
           from: "Traditions Field Club <noreply@traditionsfieldclub.com>",
           to: ["admin@traditionsfieldclub.com", "brian@traditionsfieldclub.com", "jim@traditionsfieldclub.com"],
           replyTo: email.trim(),
-          subject: `New Contact Form: ${topic} — ${firstName} ${lastName}`,
+          subject: `New Contact Form: ${topicLabel} — ${firstName} ${lastName}`,
           html: `
             <h2>New Contact Form Submission</h2>
             <table style="border-collapse:collapse;width:100%;max-width:600px;">
               <tr><td style="padding:8px;border:1px solid #ddd;font-weight:bold;">Name</td><td style="padding:8px;border:1px solid #ddd;">${esc(firstName.trim())} ${esc(lastName.trim())}</td></tr>
               <tr><td style="padding:8px;border:1px solid #ddd;font-weight:bold;">Email</td><td style="padding:8px;border:1px solid #ddd;"><a href="mailto:${esc(email.trim())}">${esc(email.trim())}</a></td></tr>
               <tr><td style="padding:8px;border:1px solid #ddd;font-weight:bold;">Phone</td><td style="padding:8px;border:1px solid #ddd;">${esc(phone.trim())}</td></tr>
-              <tr><td style="padding:8px;border:1px solid #ddd;font-weight:bold;">Topic</td><td style="padding:8px;border:1px solid #ddd;">${esc(topic)}</td></tr>
+              <tr><td style="padding:8px;border:1px solid #ddd;font-weight:bold;">Topic</td><td style="padding:8px;border:1px solid #ddd;">${esc(topicLabel)}</td></tr>
               <tr><td style="padding:8px;border:1px solid #ddd;font-weight:bold;">Message</td><td style="padding:8px;border:1px solid #ddd;">${esc((message || "N/A").trim())}</td></tr>
             </table>
             <p style="color:#999;font-size:12px;margin-top:20px;">Submitted from the Traditions Field Club website contact form.</p>

@@ -69,7 +69,7 @@ export default function TrailRides() {
                   Interested in riding with us? Let us know.
                 </p>
                 <Link
-                  href="/contact"
+                  href="/contact?topic=trail-rides"
                   className="inline-block bg-[#a75235] text-[#f5f2ec] px-8 py-3 font-semibold tracking-wide hover:bg-[#162838] transition-colors rounded-lg"
                   style={heading}
                 >
