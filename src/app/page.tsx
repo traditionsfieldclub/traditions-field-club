@@ -524,7 +524,7 @@ export default function Home() {
                     src="/images/phase4_equestrian_horse_logo.webp"
                     alt="A chestnut horse grazing between tall pine trees, with the Traditions Field Club logo"
                     fill
-                    className="object-cover object-[center_90%]"
+                    className="object-cover object-[center_72%]"
                     sizes="(max-width: 1024px) 100vw, 50vw"
                   />
                 </div>
