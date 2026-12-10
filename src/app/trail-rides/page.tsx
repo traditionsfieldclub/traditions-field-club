@@ -55,7 +55,7 @@ export default function TrailRides() {
                 </div>
                 <p className="text-lg text-[#333333] leading-relaxed mb-6">
                   There is a quieter way to take in the Lowcountry. On horseback, our 410 acres in
-                  Ruffin, South Carolina, open up through pine woods and trails by the
+                  Ruffin, South Carolina, open up through quiet woods and trails by the
                   Little Salkehatchie River, with the Traditions Equestrian Director as your host.
                 </p>
                 <p className="text-lg text-[#333333] leading-relaxed mb-8">

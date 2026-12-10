@@ -90,7 +90,7 @@ export default function Home() {
                   Trail Rides at Traditions
                 </h2>
                 <p className="text-lg text-[#333333] leading-relaxed mb-8">
-                  Ride our 410 acres through pine woods and trails by the Little Salkehatchie River.
+                  Ride our 410 acres through quiet woods and trails by the Little Salkehatchie River.
                 </p>
                 <Link
                   href="/trail-rides"
