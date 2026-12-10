@@ -56,7 +56,7 @@ export default function TrailRides() {
                 <p className="text-lg text-[#333333] leading-relaxed mb-6">
                   There is a quieter way to take in the Lowcountry. On horseback, our 410 acres in
                   Ruffin, South Carolina, open up through pine woods and open fields along the
-                  Little Salkehatchie River, with Jim and Brian as your hosts.
+                  Little Salkehatchie River, with the Traditions Equestrian Director as your host.
                 </p>
                 <p className="text-lg text-[#333333] leading-relaxed mb-8">
                   Trail rides are part of our 2027 equestrian build-out, and for now they are still
