@@ -35,13 +35,13 @@ export default function TrailRides() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
               {/* Image */}
-              <div className="relative h-[380px] sm:h-[460px] md:h-[560px] lg:h-[600px] rounded-lg overflow-hidden">
+              <div className="relative aspect-[5/4] rounded-lg overflow-hidden">
                 <FadeImage
-                  src="/images/phase4_equestrian_horse_logo.webp"
-                  alt="A chestnut horse grazing between tall pine trees, with the Traditions Field Club logo"
+                  src="/images/trail_rides_sunset_pov.webp"
+                  alt="View from the saddle over a palomino's ears and mane, following a rider in a Traditions jacket down a sandy lane toward the sunset"
                   fill
                   priority
-                  className="object-cover object-[center_90%]"
+                  className="object-cover object-bottom"
                   sizes="(max-width: 1024px) 100vw, 50vw"
                 />
               </div>

@@ -54,7 +54,7 @@ export default function Home() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
               {/* Horse Image */}
               <div
-                className={`relative h-[320px] sm:h-[380px] md:h-[440px] transition-all duration-500 ease-out ${
+                className={`relative aspect-[5/4] transition-all duration-500 ease-out ${
                   isVisible("trail-rides")
                     ? "opacity-100 translate-y-0"
                     : "opacity-0 translate-y-3"
@@ -62,10 +62,10 @@ export default function Home() {
               >
                 <div className="absolute inset-0 rounded-lg overflow-hidden">
                   <FadeImage
-                    src="/images/phase4_equestrian_horse_logo.webp"
-                    alt="A chestnut horse grazing between tall pine trees, with the Traditions Field Club logo"
+                    src="/images/trail_rides_sunset_pov.webp"
+                    alt="View from the saddle over a palomino's ears and mane, following a rider in a Traditions jacket down a sandy lane toward the sunset"
                     fill
-                    className="object-cover object-[center_72%]"
+                    className="object-cover object-bottom"
                     sizes="(max-width: 1024px) 100vw, 50vw"
                   />
                 </div>
