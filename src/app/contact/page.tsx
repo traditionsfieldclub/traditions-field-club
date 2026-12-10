@@ -441,7 +441,7 @@ function ContactContent() {
                     >
                       <option value="">Select a topic...</option>
                       <option value="membership">Membership Inquiry</option>
-                      <option value="lessons">Lessons</option>
+                      <option value="lessons">Shooting Lessons</option>
                       <option value="trail-rides">Trail Rides</option>
                       <option value="private-equestrian-lessons">Private Equestrian Lessons</option>
                       <option value="partnerships">Partnerships</option>
