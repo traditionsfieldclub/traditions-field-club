@@ -438,6 +438,10 @@ export default function Roadmap() {
                   with equestrian facilities, trail rides and private instruction, plus a farm build-out
                   that roots members and their families in this land for generations.
                 </p>
+                <p className="text-[#333333] leading-relaxed mb-6">
+                  Dog park and member dog training: a place for members to train
+                  and run their dogs on Traditions land, by the pavilion and the stables. Reserved for members.
+                </p>
                 <Link
                   href="/trail-rides"
                   className="inline-block text-[#a75235] font-semibold tracking-wide border-b border-[#a75235]/40 pb-1 hover:border-[#a75235] transition-colors"
