@@ -74,6 +74,12 @@
       if (Number.isInteger(saved.standIndex)) standIndex = Math.max(0, Math.min(saved.standIndex, courses[activeCourse].stands.length - 1));
     } catch { notify('Saved scorecard could not be read. A new blank scorecard is ready; the old saved data has not been changed.'); }
   }
+  // Stands with a known pair type read "3 True Pairs" or "4 Report Pairs"; others keep "N pairs".
+  function pairsText(stand) {
+    const kind = stand.pairType === 'true' ? 'True' : stand.pairType === 'report' ? 'Report' : '';
+    if (!kind) return `${stand.pairs} ${stand.pairs === 1 ? 'pair' : 'pairs'}`;
+    return `${stand.pairs} ${kind} ${stand.pairs === 1 ? 'Pair' : 'Pairs'}`;
+  }
   function renderGuide() {
     const course = courses[guideCourse];
     const wrap = $('course-guide');
@@ -85,7 +91,7 @@
     course.stands.forEach((stand) => {
       const detail = el('details');
       const heading = el('summary');
-      heading.append(el('span', 'stand-number', stand.number), el('span', '', `Stand ${stand.number}`), el('span', 'stand-meta', `${stand.pairs} pairs · ${stand.targets} targets`));
+      heading.append(el('span', 'stand-number', stand.number), el('span', '', `Stand ${stand.number}`), el('span', 'stand-meta', `${pairsText(stand)} · ${stand.targets} targets`));
       detail.append(heading, el('p', '', `Stand notes: ${stand.notes}`));
       list.append(detail);
     });
@@ -111,11 +117,15 @@
     $('score-course').value = activeCourse;
     const stands = courses[activeCourse].stands;
     $('stand-select').replaceChildren(...stands.map((stand, index) => {
-      const option = el('option', '', `Stand ${stand.number} · ${stand.targets} targets`);
+      const option = el('option', '', `Stand ${stand.number} · ${pairsText(stand)} · ${stand.targets} targets`);
       option.value = index;
       return option;
     }));
     $('stand-select').value = standIndex;
+    const current = stands[standIndex];
+    const detail = $('stand-detail');
+    detail.textContent = `Stand ${current.number}: ${pairsText(current)} · ${current.targets} targets`;
+    detail.hidden = false;
     $('previous-stand').disabled = standIndex === 0;
     $('next-stand').disabled = standIndex === stands.length - 1;
     $('totals').replaceChildren();
