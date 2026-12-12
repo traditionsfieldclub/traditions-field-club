@@ -7,105 +7,180 @@
         "pairs": 3,
         "targets": 6,
         "notes": "Coming soon \u2014 Jim to fill",
-        "pairType": "true"
+        "pairType": "true",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "true",
+          "advanced": "true"
+        }
       },
       {
         "number": 2,
         "pairs": 3,
         "targets": 6,
         "notes": "Coming soon \u2014 Jim to fill",
-        "pairType": "true"
+        "pairType": "true",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "report",
+          "advanced": "true"
+        }
       },
       {
         "number": 3,
         "pairs": 3,
         "targets": 6,
         "notes": "Coming soon \u2014 Jim to fill",
-        "pairType": "report"
+        "pairType": "report",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "report",
+          "advanced": "report"
+        }
       },
       {
         "number": 4,
         "pairs": 3,
         "targets": 6,
         "notes": "Coming soon \u2014 Jim to fill",
-        "pairType": "report"
+        "pairType": "report",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "report",
+          "advanced": "report"
+        }
       },
       {
         "number": 5,
         "pairs": 3,
         "targets": 6,
         "notes": "Coming soon \u2014 Jim to fill",
-        "pairType": "true"
+        "pairType": "true",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "true",
+          "advanced": "true"
+        }
       },
       {
         "number": 6,
         "pairs": 3,
         "targets": 6,
         "notes": "Coming soon \u2014 Jim to fill",
-        "pairType": "true"
+        "pairType": "true",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "report",
+          "advanced": "true"
+        }
       },
       {
         "number": 7,
         "pairs": 4,
         "targets": 8,
         "notes": "Coming soon \u2014 Jim to fill",
-        "pairType": "true"
+        "pairType": "true",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "true",
+          "advanced": "true"
+        }
       },
       {
         "number": 8,
         "pairs": 3,
         "targets": 6,
         "notes": "Coming soon \u2014 Jim to fill",
-        "pairType": "report"
+        "pairType": "report",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "report",
+          "advanced": "report"
+        }
       },
       {
         "number": 9,
         "pairs": 4,
         "targets": 8,
         "notes": "Coming soon \u2014 Jim to fill",
-        "pairType": "true"
+        "pairType": "true",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "report",
+          "advanced": "true"
+        }
       },
       {
         "number": 10,
         "pairs": 3,
         "targets": 6,
         "notes": "Coming soon \u2014 Jim to fill",
-        "pairType": "report"
+        "pairType": "report",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "report",
+          "advanced": "report"
+        }
       },
       {
         "number": 11,
         "pairs": 4,
         "targets": 8,
         "notes": "Coming soon \u2014 Jim to fill",
-        "pairType": "true"
+        "pairType": "true",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "true",
+          "advanced": "true"
+        }
       },
       {
         "number": 12,
         "pairs": 4,
         "targets": 8,
         "notes": "Coming soon \u2014 Jim to fill",
-        "pairType": "true"
+        "pairType": "true",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "report",
+          "advanced": "true"
+        }
       },
       {
         "number": 13,
         "pairs": 4,
         "targets": 8,
         "notes": "Coming soon \u2014 Jim to fill",
-        "pairType": "report"
+        "pairType": "report",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "report",
+          "advanced": "report"
+        }
       },
       {
         "number": 14,
         "pairs": 3,
         "targets": 6,
         "notes": "Coming soon \u2014 Jim to fill",
-        "pairType": "true"
+        "pairType": "true",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "true",
+          "advanced": "true"
+        }
       },
       {
         "number": 15,
         "pairs": 3,
         "targets": 6,
         "notes": "Coming soon \u2014 Jim to fill",
-        "pairType": "report"
+        "pairType": "report",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "report",
+          "advanced": "report"
+        }
       }
     ]
   },
@@ -114,75 +189,147 @@
     "stands": [
       {
         "number": 1,
-        "pairs": 4,
-        "targets": 8,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "pairs": 5,
+        "targets": 10,
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "true",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "true",
+          "advanced": "true"
+        }
       },
       {
         "number": 2,
         "pairs": 4,
         "targets": 8,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "report",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "report",
+          "advanced": "report"
+        }
       },
       {
         "number": 3,
         "pairs": 4,
         "targets": 8,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "report",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "report",
+          "advanced": "true"
+        }
       },
       {
         "number": 4,
         "pairs": 4,
         "targets": 8,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "true",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "true",
+          "advanced": "true"
+        }
       },
       {
         "number": 5,
         "pairs": 4,
         "targets": 8,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "report",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "report",
+          "advanced": "report"
+        }
       },
       {
         "number": 6,
         "pairs": 5,
         "targets": 10,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "report",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "report",
+          "advanced": "true"
+        }
       },
       {
         "number": 7,
         "pairs": 4,
         "targets": 8,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "true",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "true",
+          "advanced": "true"
+        }
       },
       {
         "number": 8,
         "pairs": 4,
         "targets": 8,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "report",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "report",
+          "advanced": "true"
+        }
       },
       {
         "number": 9,
         "pairs": 4,
         "targets": 8,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "true",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "true",
+          "advanced": "true"
+        }
       },
       {
         "number": 10,
         "pairs": 4,
         "targets": 8,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "report",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "report",
+          "advanced": "report"
+        }
       },
       {
         "number": 11,
         "pairs": 4,
         "targets": 8,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "true",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "true",
+          "advanced": "true"
+        }
       },
       {
         "number": 12,
-        "pairs": 5,
-        "targets": 10,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "pairs": 4,
+        "targets": 8,
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "report",
+        "pairTypes": {
+          "beginner": "report",
+          "intermediate": "report",
+          "advanced": "true"
+        }
       }
     ]
   }

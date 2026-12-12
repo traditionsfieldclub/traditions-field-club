@@ -7,6 +7,9 @@
   let guideCourse = 'Riverside';
   let activeCourse = 'Riverside';
   let standIndex = 0;
+  const DIFFICULTIES = ['beginner', 'intermediate', 'advanced'];
+  let difficulty = 'intermediate';
+  const difficultyLabel = (value) => value.charAt(0).toUpperCase() + value.slice(1);
   let rounds = {};
   let noticeTimer;
   const el = (tag, className, text) => {
@@ -45,7 +48,7 @@
   $('visit-date').value = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
 
   function persist() {
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ activeCourse, standIndex, rounds })); }
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ activeCourse, standIndex, difficulty, rounds })); }
     catch { notify('Storage is unavailable or full. Keep this page open and share your results before leaving.', true); }
   }
   function round() {
@@ -70,13 +73,20 @@
           scores: courses[name].stands.map((stand, i) => Array.from({length: stand.targets}, (_, t) => [0, 1].includes(s.scores[i]?.[t]) ? s.scores[i][t] : null))
         })) };
       }
+      // Rounds saved before difficulty levels existed have no difficulty; they open as Intermediate.
+      difficulty = DIFFICULTIES.includes(saved.difficulty) ? saved.difficulty : 'intermediate';
       if (Object.hasOwn(courses, saved.activeCourse)) activeCourse = saved.activeCourse;
       if (Number.isInteger(saved.standIndex)) standIndex = Math.max(0, Math.min(saved.standIndex, courses[activeCourse].stands.length - 1));
     } catch { notify('Saved scorecard could not be read. A new blank scorecard is ready; the old saved data has not been changed.'); }
   }
+  // The pair type depends on the chosen difficulty; courses without a difficulty map fall back to pairType.
+  function pairKind(stand) {
+    return stand.pairTypes?.[difficulty] ?? stand.pairType;
+  }
   // Stands with a known pair type read "3 True Pairs" or "4 Report Pairs"; others keep "N pairs".
   function pairsText(stand) {
-    const kind = stand.pairType === 'true' ? 'True' : stand.pairType === 'report' ? 'Report' : '';
+    const type = pairKind(stand);
+    const kind = type === 'true' ? 'True' : type === 'report' ? 'Report' : '';
     if (!kind) return `${stand.pairs} ${stand.pairs === 1 ? 'pair' : 'pairs'}`;
     return `${stand.pairs} ${kind} ${stand.pairs === 1 ? 'Pair' : 'Pairs'}`;
   }
@@ -86,6 +96,9 @@
     wrap.replaceChildren();
     const summary = el('div', 'course-summary');
     summary.append(el('h2', '', guideCourse), el('span', 'pill', `${course.stands.length} STATIONS · 100 TARGETS`), el('p', '', course.description));
+    const trueStands = course.stands.filter((s) => pairKind(s) === 'true').length;
+    const reportStands = course.stands.length - trueStands;
+    summary.append(el('p', 'difficulty-summary', `${difficultyLabel(difficulty)}: ${trueStands} true pair ${trueStands === 1 ? 'stand' : 'stands'}, ${reportStands} report pair ${reportStands === 1 ? 'stand' : 'stands'}.`));
     wrap.append(summary);
     const list = el('div', 'stand-list');
     course.stands.forEach((stand) => {
@@ -115,6 +128,7 @@
   function renderScorecard() {
     if (!courses[activeCourse]) return;
     $('score-course').value = activeCourse;
+    document.querySelectorAll('[data-difficulty-select]').forEach((select) => { select.value = difficulty; });
     const stands = courses[activeCourse].stands;
     $('stand-select').replaceChildren(...stands.map((stand, index) => {
       const option = el('option', '', `Stand ${stand.number} · ${pairsText(stand)} · ${stand.targets} targets`);
@@ -184,6 +198,15 @@
     activeCourse = $('score-course').value; standIndex = 0;
     persist(); renderScorecard();
   });
+  // One difficulty drives the Course Guide and the Scorecard; scores are never touched.
+  function setDifficulty(value) {
+    if (!DIFFICULTIES.includes(value)) return;
+    difficulty = value;
+    persist(); renderGuide(); renderScorecard();
+  }
+  document.querySelectorAll('[data-difficulty-select]').forEach((select) => {
+    select.addEventListener('change', () => setDifficulty(select.value));
+  });
   function changeStand(value) {
     if (!courses[activeCourse]) return;
     standIndex = Math.max(0, Math.min(value, courses[activeCourse].stands.length - 1));
@@ -199,7 +222,7 @@
     persist(); renderScorecard();
   });
   function resultText() {
-    return ['Traditions Field Club', `${activeCourse} · 100-target round`, '', ...round().shooters.map((s) => {
+    return ['Traditions Field Club', `${activeCourse} · ${difficultyLabel(difficulty)} · 100-target round`, '', ...round().shooters.map((s) => {
       const total = totalsFor(s);
       return `${s.name}: ${total.hits}/100 (${total.scored}/100 scored)\n` + s.scores.map((values, i) => `Stand ${i + 1}: ${values.filter((x) => x === 1).length}/${values.length} [${values.map((x) => x === 1 ? '✓' : x === 0 ? '×' : '–').join(' ')}]`).join('\n');
     }), '', '✓ hit · × miss · – unscored'].join('\n');
