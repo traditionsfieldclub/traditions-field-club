@@ -43,6 +43,8 @@
       <p class="eyebrow">EXPLORE THE GROUNDS</p><h1 id="course-title">Find your stand.</h1><p class="intro">Two courses. A different view at every station.</p>
       <img class="course-photo" src="./assets/riverside-river.webp" alt="Hardwoods along the river on the Riverside course">
       <div class="segmented" aria-label="Course guide"><button type="button" class="active" data-guide="Riverside" aria-pressed="true">Riverside</button><button type="button" data-guide="Evergreen" aria-pressed="false">Evergreen</button></div>
+      <label for="guide-difficulty">Difficulty</label><select id="guide-difficulty" class="difficulty-select" data-difficulty-select><option value="beginner">Beginner</option><option value="intermediate" selected>Intermediate</option><option value="advanced">Advanced</option></select>
+      <p class="difficulty-hint">Beginner sticks with report pairs. Intermediate adds a few true pairs. Advanced is heavy on true pairs.</p>
       <div id="course-guide" aria-live="polite"><p>Loading course guide…</p></div>
       <div class="section-heading"><p class="eyebrow">GETTING HERE</p><h2>Meet us at Traditions.</h2></div>
       <div class="card"><h3>Club entrance</h3><p class="muted">32.89686, −80.85464</p><div class="two-col"><a class="button outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=32.89686,-80.85464" target="_blank" rel="noopener">Google Maps ↗</a><a class="button outline" href="https://maps.apple.com/?daddr=32.89686,-80.85464" target="_blank" rel="noopener">Apple Maps ↗</a></div></div>
@@ -51,7 +53,7 @@
     </section>
     <section id="scorecard" class="screen content" hidden aria-labelledby="score-title">
       <p class="eyebrow">ONE TARGET AT A TIME</p><h1 id="score-title">Make it count.</h1><p class="intro">Your round, saved on this device. No signal needed after your first visit.</p>
-      <label for="score-course">Course</label><select id="score-course"><option>Riverside</option><option>Evergreen</option></select>
+      <div class="select-row"><div><label for="score-course">Course</label><select id="score-course"><option>Riverside</option><option>Evergreen</option></select></div><div><label for="score-difficulty">Difficulty</label><select id="score-difficulty" class="difficulty-select" data-difficulty-select><option value="beginner">Beginner</option><option value="intermediate" selected>Intermediate</option><option value="advanced">Advanced</option></select></div></div>
       <form id="shooter-form" class="add-shooter"><label for="shooter-name">Add a shooter</label><div class="input-row"><input id="shooter-name" maxlength="40" autocomplete="off" placeholder="Shooter name" required><button class="button navy" type="submit">Add</button></div></form>
       <div id="totals" class="totals" aria-live="polite"></div>
       <div class="stand-navigation"><button id="previous-stand" class="button outline" type="button" aria-label="Previous stand">←</button><div><label for="stand-select">Scoring stand</label><select id="stand-select"></select></div><button id="next-stand" class="button outline" type="button" aria-label="Next stand">→</button></div>
@@ -60,7 +62,7 @@
       <div id="target-grid"></div>
       <button id="share-results" class="button navy full" type="button">Share results ↗</button>
       <button id="reset-round" class="text-button" type="button">Start a new round on this course</button>
-      <p class="footnote">100-target preset from the club’s printed scorecards. Scorecards stay on this device; clearing browser data removes them. Share a copy to keep your results.</p>
+      <p class="footnote">100-target preset from the club’s printed scorecards. Scorecards stay on this device; clearing browser data removes them. Share a copy to keep your results. Changing difficulty only changes the True and Report pair labels; your scores stay as entered.</p>
     </section>
     <section id="watch" class="screen content" hidden aria-labelledby="watch-title">
       <p class="eyebrow">A LITTLE LOWCOUNTRY</p><h1 id="watch-title">Wish you were here.</h1><p class="intro">A look at the land, the clays, and the people who make it Traditions.</p>

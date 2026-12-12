@@ -1,6 +1,6 @@
 'use strict';
 // Change VERSION whenever any local asset or event/course data changes.
-const VERSION = 'v2';
+const VERSION = 'v3';
 // Namespace includes the mount path, so two subpath previews do not clear each other's cache.
 const PREFIX = `traditions-pwa-${encodeURIComponent(new URL('./', self.location).pathname)}-`;
 const CACHE = PREFIX + VERSION;
