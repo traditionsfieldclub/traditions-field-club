@@ -6,91 +6,106 @@
         "number": 1,
         "pairs": 3,
         "targets": 6,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "true"
       },
       {
         "number": 2,
-        "pairs": 4,
-        "targets": 8,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "pairs": 3,
+        "targets": 6,
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "true"
       },
       {
         "number": 3,
         "pairs": 3,
         "targets": 6,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "report"
       },
       {
         "number": 4,
-        "pairs": 4,
-        "targets": 8,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "pairs": 3,
+        "targets": 6,
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "report"
       },
       {
         "number": 5,
         "pairs": 3,
         "targets": 6,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "true"
       },
       {
         "number": 6,
         "pairs": 3,
         "targets": 6,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "true"
       },
       {
         "number": 7,
-        "pairs": 3,
-        "targets": 6,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "pairs": 4,
+        "targets": 8,
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "true"
       },
       {
         "number": 8,
         "pairs": 3,
         "targets": 6,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "report"
       },
       {
         "number": 9,
         "pairs": 4,
         "targets": 8,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "true"
       },
       {
         "number": 10,
         "pairs": 3,
         "targets": 6,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "report"
       },
       {
         "number": 11,
-        "pairs": 3,
-        "targets": 6,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "pairs": 4,
+        "targets": 8,
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "true"
       },
       {
         "number": 12,
         "pairs": 4,
         "targets": 8,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "true"
       },
       {
         "number": 13,
-        "pairs": 3,
-        "targets": 6,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "pairs": 4,
+        "targets": 8,
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "report"
       },
       {
         "number": 14,
         "pairs": 3,
         "targets": 6,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "true"
       },
       {
         "number": 15,
-        "pairs": 4,
-        "targets": 8,
-        "notes": "Coming soon \u2014 Jim to fill"
+        "pairs": 3,
+        "targets": 6,
+        "notes": "Coming soon \u2014 Jim to fill",
+        "pairType": "report"
       }
     ]
   },
