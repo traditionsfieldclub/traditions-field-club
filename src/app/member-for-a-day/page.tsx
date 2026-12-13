@@ -4,9 +4,29 @@ import Header from "@/components/Header";
 import AnnouncementBar from "@/components/AnnouncementBar";
 import Footer from "@/components/Footer";
 import Picture from "@/components/Picture";
+import { useState } from "react";
 import AcuityEmbed from "@/components/AcuityEmbed";
 
+const TIERS = {
+  experienced: {
+    label: "Experienced",
+    price: "$100",
+    appointmentType: "99504429",
+    title: "Book Member for a Day (Experienced)",
+  },
+  guided: {
+    label: "Guided",
+    price: "$175",
+    appointmentType: "101487075",
+    title: "Book Member for a Day (Guided)",
+  },
+} as const;
+
+type TierKey = keyof typeof TIERS;
+
 export default function MemberForADay() {
+  const [tier, setTier] = useState<TierKey>("experienced");
+  const selected = TIERS[tier];
   return (
     <>
       <AnnouncementBar />
@@ -26,7 +46,7 @@ export default function MemberForADay() {
               Member for a Day
             </h1>
             <p className="text-lg md:text-xl text-[#f5f2ec] max-w-2xl mx-auto opacity-90">
-              $100 per shooter, all in. 50 shots, about an hour to an hour and a half. Starting Tuesday, October 20.
+              Experienced $100 or Guided $175 per shooter. 50 targets included with either.
             </p>
           </div>
         </section>
@@ -41,32 +61,61 @@ export default function MemberForADay() {
               >
                 Your day on the property
               </h2>
-              <p className="text-2xl text-[#162838] font-semibold mb-4">$100 per shooter, all in</p>
+              <p className="text-2xl text-[#162838] font-semibold mb-4">From $100 per shooter</p>
               <p className="text-[#333333] leading-relaxed mb-6">
-                Spend a day on the property the way our members do. We start at the 5-Stand with a few practice shots and a little instruction, then head out for a guided round on a few of our signature stands. Plan on about an hour to an hour and a half. Starting Tuesday, October 20.
+                Spend a day on the property the way our members do. Choose the visit that fits your group. Both include 50 targets and complimentary eye and ear protection.
               </p>
-              <ul className="space-y-3 text-[#333333] mb-6">
-                {[
-                  "A warm-up and a little instruction at the 5-Stand",
-                  "A guided round on a few of our signature stands",
-                  "50 shots in all, covering the warm-up and the round",
-                  "Shotgun rental, shells, and eye and ear protection all included",
-                ].map((item) => (
-                  <li key={item} className="flex items-start gap-3">
-                    <span className="w-6 h-6 bg-[#4d5c47] rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
-                      <svg className="w-3 h-3 text-[#f5f2ec]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
-                      </svg>
-                    </span>
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
+
+              <div className="space-y-4 mb-6">
+                <div className="bg-white rounded-lg shadow-sm border border-[#e8e4dc] border-l-4 border-l-[#4d5c47] p-5">
+                  <div className="flex items-baseline justify-between gap-3 mb-1">
+                    <h3 className="text-xl text-[#162838]" style={{ fontFamily: "var(--font-heading), serif" }}>
+                      Experienced
+                    </h3>
+                    <span className="text-xl text-[#162838] font-semibold">$100 <span className="text-sm font-normal text-[#666666]">per shooter</span></span>
+                  </div>
+                  <p className="text-[#333333] leading-relaxed">
+                    A hosted round and 50 targets, with no instruction. Bring your own shotgun and shells, or add them on site.
+                  </p>
+                </div>
+                <div className="bg-white rounded-lg shadow-sm border border-[#e8e4dc] border-l-4 border-l-[#a75235] p-5">
+                  <div className="flex items-baseline justify-between gap-3 mb-1">
+                    <h3 className="text-xl text-[#162838]" style={{ fontFamily: "var(--font-heading), serif" }}>
+                      Guided
+                    </h3>
+                    <span className="text-xl text-[#162838] font-semibold">$175 <span className="text-sm font-normal text-[#666666]">per shooter</span></span>
+                  </div>
+                  <p className="text-[#333333] leading-relaxed">
+                    A hosted round with full safety and shooting instruction, plus 50 targets. Built for first-time shooters, newer sporting clays shooters, or mixed-experience groups. Guided visits often run longer than an hour and a half.
+                  </p>
+                </div>
+              </div>
+
+              <div className="mb-6">
+                <p className="text-sm text-[#a75235] tracking-[0.2em] uppercase mb-2">Add on site, both visits</p>
+                <ul className="space-y-2 text-[#333333]">
+                  {[
+                    "Loaner shotgun: $30",
+                    "Shells: $14 per box",
+                    "Extra clays: $0.60 each",
+                    "Eye and ear protection: complimentary",
+                  ].map((item) => (
+                    <li key={item} className="flex items-start gap-3">
+                      <span className="w-6 h-6 bg-[#4d5c47] rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+                        <svg className="w-3 h-3 text-[#f5f2ec]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
+                        </svg>
+                      </span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
               <p className="text-[#333333] mb-4">
-                Having a good time? Keep shooting past 50 if you like. Extra clays and shells are an added charge.
+                Having a good time? Keep shooting past 50 if you like.
               </p>
               <p className="text-sm text-[#666666] italic mb-6">
-                Join within 30 days and your $100 goes toward your Prime membership.
+                Join within 30 days and your Member for a Day fee goes toward your Prime membership.
               </p>
               <p className="text-[#333333] mb-6">
                 Prefer to talk it through? Call us at{" "}
@@ -92,11 +141,39 @@ export default function MemberForADay() {
               >
                 Book your day
               </h2>
-              <p className="text-[#333333] mb-6">
-                Pick your date and time below. $100 per shooter, paid securely when you book. Bringing friends? Add up to 3 more shooters.
+              <p className="text-[#333333] mb-4">
+                Choose your visit, then pick your date and time below. Paid securely when you book. Bringing friends? Add up to 3 more shooters.
               </p>
 
-              <AcuityEmbed appointmentType="99504429" title="Book Member for a Day" />
+              <div role="tablist" aria-label="Choose your Member for a Day visit" className="grid grid-cols-2 gap-3 mb-6">
+                {(Object.keys(TIERS) as TierKey[]).map((key) => {
+                  const active = key === tier;
+                  return (
+                    <button
+                      key={key}
+                      type="button"
+                      role="tab"
+                      aria-selected={active}
+                      onClick={() => setTier(key)}
+                      className={`rounded-lg border-2 px-3 py-3 text-center transition-colors ${active
+                          ? "bg-[#a75235] border-[#a75235] text-[#f5f2ec]"
+                          : "bg-white border-[#a75235] text-[#a75235] hover:bg-[#a75235]/10"
+                      }`}
+                      style={{ fontFamily: "var(--font-heading), serif" }}
+                    >
+                      <span className="block font-bold uppercase tracking-wide text-sm">{TIERS[key].label}</span>
+                      <span className="block text-lg font-semibold">{TIERS[key].price} per shooter</span>
+                    </button>
+                  );
+                })}
+              </div>
+              <p className="text-sm text-[#666666] text-center mb-4">
+                {tier === "experienced"
+                  ? "Experienced: hosted round and 50 targets, no instruction."
+                  : "Guided: hosted round with full safety and shooting instruction plus 50 targets."}
+              </p>
+
+              <AcuityEmbed key={selected.appointmentType} appointmentType={selected.appointmentType} title={selected.title} />
             </div>
           </div>
         </section>

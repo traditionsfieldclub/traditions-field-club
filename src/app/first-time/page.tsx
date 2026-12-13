@@ -24,11 +24,11 @@ const visit = [
   },
   {
     title: "Warm up at the 5-Stand",
-    text: "We start at the 5-Stand with a few practice shots and a little instruction, so you feel comfortable before heading out.",
+    text: "We start at the 5-Stand with a few practice shots, so you feel comfortable before heading out. On a Guided visit, this is where full shooting instruction begins.",
   },
   {
     title: "A guided round on our signature stands",
-    text: "Then we head out to a few of our signature stands. Your 50 shots cover both the warm-up and the round. Having a good time? Keep shooting past 50 if you like. Extra clays and shells are an added charge. Take your time. Ask anything. Nobody is keeping score unless you want to.",
+    text: "Then we head out to a few of our signature stands. Your 50 targets cover both the warm-up and the round. Having a good time? Keep shooting past 50 if you like. Extra clays are $0.60 each. Take your time. Ask anything. Nobody is keeping score unless you want to.",
   },
 ];
 
@@ -36,20 +36,21 @@ const bring = [
   { label: "Valid ID", note: "Required for every shooter" },
   { label: "Closed-toe shoes", note: "Required on the course" },
   { label: "Clothes for the weather", note: "You will be outside and walking" },
-  { label: "Your own shotgun", note: "Optional; shotgun rental is included with Member for a Day" },
+  { label: "Your own shotgun and shells", note: "Optional; a loaner shotgun is $30 and shells are $14 per box, available on site" },
 ];
 
 const included = [
-  "Shotgun rental",
-  "Shells",
-  "Eye and ear protection",
+  "A hosted round with one of us",
+  "50 targets",
+  "Eye and ear protection, complimentary",
+  "Guided only: full safety and shooting instruction",
 ];
 
 const faqs = [
   {
     question: "What does a first visit cost?",
     answer:
-      "A tour of Traditions is complimentary: no cost, no commitment. If you want to shoot, Member for a Day is $100 per shooter. Shotgun rental, shells, and eye and ear protection all included. Extra clays and shells beyond 50 shots are an added charge.",
+      "A tour of Traditions is complimentary: no cost, no commitment. If you want to shoot, Member for a Day is $100 per shooter for Experienced (a hosted round and 50 targets, no instruction) or $175 per shooter for Guided (adds full safety and shooting instruction, built for first-time shooters). Eye and ear protection are complimentary. On site, a loaner shotgun is $30, shells are $14 per box and extra clays are $0.60 each.",
   },
   {
     question: "Where are you?",
@@ -59,12 +60,12 @@ const faqs = [
   {
     question: "Do I need experience?",
     answer:
-      "No. Beginners are welcome. We start with a safety walk-through and stay with you on the course.",
+      "No. Beginners are welcome. Choose Guided and we start with a safety walk-through, then stay with you on the course with full shooting instruction.",
   },
   {
     question: "How long should I plan for?",
     answer:
-      "A tour takes about an hour. A Member for a Day visit runs about an hour to an hour and a half, including the safety walk-through, a warm-up at the 5-Stand and a guided round on our signature stands, 50 shots in all.",
+      "A tour takes about an hour. An Experienced Member for a Day visit runs about an hour to an hour and a half, including the safety walk-through, a warm-up at the 5-Stand and a hosted round on our signature stands, 50 targets in all. Guided visits often run longer because they include instruction.",
   },
   {
     question: "Can I bring my children?",
@@ -74,7 +75,7 @@ const faqs = [
   {
     question: "What if I don't have a shotgun?",
     answer:
-      "You don't need one. Member for a Day includes shotgun rental, shells, and eye and ear protection.",
+      "You don't need one. A loaner shotgun is $30 and shells are $14 per box, both available on site. Eye and ear protection are complimentary.",
   },
 ];
 
@@ -165,13 +166,15 @@ export default function FirstTime() {
                 <a href="/tour#book" className={`${btnOutline} mt-auto`} style={heading}>Book a Tour</a>
               </div>
               <div className="bg-white rounded-lg shadow-sm border border-[#e8e4dc] p-7 md:p-9 flex flex-col">
-                <p className="text-[#a75235] text-sm tracking-[0.2em] uppercase mb-2">$100 per shooter</p>
+                <p className="text-[#a75235] text-sm tracking-[0.2em] uppercase mb-2">From $100 per shooter</p>
                 <h3 className="text-2xl md:text-3xl text-[#162838] mb-3" style={heading}>Member for a Day</h3>
                 <p className="text-[#333333] leading-relaxed mb-4">
-                  50 shots, starting with a warm-up at the 5-Stand and then a guided round on a few of our signature stands, with one of us alongside you.
+                  50 targets, starting with a warm-up at the 5-Stand and then a hosted round on a few of our signature stands, with one of us alongside you.
                 </p>
                 <ul className="text-[#333333] space-y-1 mb-7">
-                  <li>Shotgun rental, shells, and eye and ear protection all included</li>
+                  <li>Experienced, $100: hosted round and 50 targets, no instruction</li>
+                  <li>Guided, $175: adds full safety and shooting instruction</li>
+                  <li>Eye and ear protection complimentary; loaner shotgun $30 and shells $14 per box on site</li>
                 </ul>
                 <a href="/member-for-a-day#book" className={`${btnPrimary} mt-auto`} style={heading}>Book Member for a Day</a>
               </div>
@@ -278,7 +281,7 @@ export default function FirstTime() {
                     </li>
                   ))}
                 </ul>
-                <p className="text-sm text-[#333333]/80 mt-4">$100 per shooter.</p>
+                <p className="text-sm text-[#333333]/80 mt-4">$100 Experienced or $175 Guided, per shooter. Loaner shotgun $30, shells $14 per box and extra clays $0.60 each, available on site.</p>
               </div>
             </div>
           </div>

@@ -21,7 +21,7 @@ function esc(s: string) {
 type Button = { label: string; note: string; href: string; primary?: boolean };
 
 const TOUR_BTN: Button = { label: "Book a Tour", note: "Complimentary, about an hour. No cost, no commitment.", href: TOUR_URL };
-const DAY_BTN: Button = { label: "Book Your Day", note: "$100 per shooter, everything included.", href: DAY_URL, primary: true };
+const DAY_BTN: Button = { label: "Book Your Day", note: "$100 Experienced, $175 Guided, per shooter. 50 targets included.", href: DAY_URL, primary: true };
 
 function buttonHtml(b: Button) {
   const bg = b.primary ? "#a75235" : "#4d5c47";
