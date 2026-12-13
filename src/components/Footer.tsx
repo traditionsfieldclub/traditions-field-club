@@ -36,7 +36,7 @@ export default function Footer() {
               Come see Traditions for yourself
             </p>
             <p className="text-[#f5f2ec]/70 mt-1">
-              Complimentary tour, no cost, no commitment. Or shoot for a day at $100 per shooter.
+              Complimentary tour, no cost, no commitment. Or shoot for a day from $100 per shooter.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto">

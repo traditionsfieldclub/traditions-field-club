@@ -402,16 +402,16 @@ export default function Membership() {
                     >
                       Member for a Day
                     </h3>
-                    <span className="text-2xl text-[#162838] font-semibold">$100 <span className="text-base font-normal text-[#666666]">per shooter, all in</span></span>
+                    <span className="text-2xl text-[#162838] font-semibold">From $100 <span className="text-base font-normal text-[#666666]">per shooter</span></span>
                   </div>
                   <p className="text-[#333333] leading-relaxed">
-                    A warm-up at the 5-Stand, then a guided round on a few of our signature stands with one of us alongside you. 50 shots in all, about an hour to an hour and a half. Extra clays and shells are an added charge.
+                    A warm-up at the 5-Stand, then a hosted round on a few of our signature stands with one of us alongside you. 50 targets in all, about an hour to an hour and a half. Extra clays are $0.60 each.
                   </p>
                   <p className="text-sm text-[#666666] italic mt-2">
-                    Join within 30 days and your $100 goes toward your Prime membership.
+                    Join within 30 days and your Member for a Day fee goes toward your Prime membership.
                   </p>
                   <p className="text-sm text-[#666666] italic mt-1">
-                    Shotgun rental, shells, and eye and ear protection all included.
+                    $100 Experienced (no instruction) or $175 Guided (full safety and shooting instruction). Eye and ear protection are complimentary. Loaner shotguns ($30) and shells ($14 per box) are available on site.
                   </p>
                   <p className="text-sm text-[#666666] mt-1">
                     Want to look around first? Ask for a complimentary tour. No cost, no commitment.

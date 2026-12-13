@@ -139,7 +139,7 @@ export default function Header() {
                     style={{ fontFamily: "var(--font-heading), serif" }}
                   >
                     <span className="block font-bold uppercase tracking-wide text-sm">Member for a Day</span>
-                    <span className="block text-xs text-[#666666]">$100 per shooter, all in</span>
+                    <span className="block text-xs text-[#666666]">From $100 per shooter</span>
                   </Link>
                 </div>
               </div>
