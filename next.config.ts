@@ -9,7 +9,7 @@ const nextConfig: NextConfig = {
       // Temporary (307) on purpose so browsers do not cache it: the destination
       // may later change to a landing page with a "Buy more clays" button.
       // /card/ is normalised to /card by Next.js before this rule runs.
-      { source: "/card", destination: "/app/", permanent: false },
+      { source: "/card", destination: "/app/#scorecard", permanent: false },
     ];
   },
 };
