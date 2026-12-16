@@ -327,6 +327,10 @@ export default function Membership() {
                   <ul className="space-y-3 text-[#333333] mb-8">
                     <li className="flex items-start gap-3">
                       <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
+                      <span>Your company&apos;s sign on the course</span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <span className="w-2 h-2 bg-[#a75235] rounded-full mt-2 flex-shrink-0"></span>
                       <span>4 member cards</span>
                     </li>
                     <li className="flex items-start gap-3">
