@@ -50,7 +50,7 @@ const faqs = [
   {
     question: "What does a first visit cost?",
     answer:
-      "A tour of Traditions is complimentary: no cost, no commitment. If you want to shoot, Member for a Day is $100 per shooter for Experienced (a hosted round and 50 targets, no instruction) or $175 per shooter for Guided (adds full safety and shooting instruction, built for first-time shooters). Eye and ear protection are complimentary. On site, a loaner shotgun is $30, shells are $14 per box and extra clays are $0.60 each.",
+      "Member for a Day is $100 per shooter for Experienced (a hosted round and 50 targets, no instruction) or $175 per shooter for Guided (adds full safety and shooting instruction, built for first-time shooters). Eye and ear protection are complimentary. On site, a loaner shotgun is $30, shells are $14 per box and extra clays are $0.60 each.",
   },
   {
     question: "Where are you?",
@@ -65,7 +65,7 @@ const faqs = [
   {
     question: "How long should I plan for?",
     answer:
-      "A tour takes about an hour. An Experienced Member for a Day visit runs about an hour to an hour and a half, including the safety walk-through, a warm-up at the 5-Stand and a hosted round on our signature stands, 50 targets in all. Guided visits often run longer because they include instruction.",
+      "An Experienced Member for a Day visit runs about an hour to an hour and a half, including the safety walk-through, a warm-up at the 5-Stand and a hosted round on our signature stands, 50 targets in all. Guided visits often run longer because they include instruction.",
   },
   {
     question: "Can I bring my children?",
@@ -149,21 +149,21 @@ export default function FirstTime() {
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-10">
               <Eyebrow>Two Ways to Start</Eyebrow>
-              <h2 className="text-3xl md:text-4xl text-[#162838]" style={heading}>Come See It, or Come Shoot</h2>
+              <h2 className="text-3xl md:text-4xl text-[#162838]" style={heading}>Come Shoot, or Ask a Member</h2>
               <Rule />
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="bg-white rounded-lg shadow-sm border border-[#e8e4dc] p-7 md:p-9 flex flex-col">
-                <p className="text-[#a75235] text-sm tracking-[0.2em] uppercase mb-2">Complimentary</p>
-                <h3 className="text-2xl md:text-3xl text-[#162838] mb-3" style={heading}>Tour Traditions</h3>
+                <p className="text-[#a75235] text-sm tracking-[0.2em] uppercase mb-2">Referrals</p>
+                <h3 className="text-2xl md:text-3xl text-[#162838] mb-3" style={heading}>Ask a Member</h3>
                 <p className="text-[#333333] leading-relaxed mb-4">
-                  Walk the grounds with one of us, see the courses and the pavilion, and get your questions answered.
+                  If you know a current member, ask them about Traditions and how to visit. You can also contact us with any questions before your first visit.
                 </p>
                 <ul className="text-[#333333] space-y-1 mb-7">
-                  <li>About an hour</li>
-                  <li>No cost, no commitment</li>
+                  <li>Talk with a current member</li>
+                  <li>Get your questions answered</li>
                 </ul>
-                <a href="/tour#book" className={`${btnOutline} mt-auto`} style={heading}>Book a Tour</a>
+                <a href="/contact" className={`${btnOutline} mt-auto`} style={heading}>Contact Us</a>
               </div>
               <div className="bg-white rounded-lg shadow-sm border border-[#e8e4dc] p-7 md:p-9 flex flex-col">
                 <p className="text-[#a75235] text-sm tracking-[0.2em] uppercase mb-2">From $100 per shooter</p>
@@ -320,10 +320,9 @@ export default function FirstTime() {
             <h2 className="text-3xl md:text-4xl text-[#f5f2ec]" style={heading}>Ready for Your First Visit?</h2>
             <Rule />
             <p className="text-[#f5f2ec] opacity-90 max-w-2xl mx-auto mb-8">
-              Book a complimentary tour or a Member for a Day, and sign the waiver ahead of time if you like. We&apos;ll see you out there.
+              Book Member for a Day, and sign the waiver ahead of time if you like. We&apos;ll see you out there.
             </p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center">
-              <a href="/tour#book" className={btnLight} style={heading}>Book a Tour</a>
               <a href="/member-for-a-day#book" className={btnPrimary} style={heading}>Book Member for a Day</a>
               <a href="/waiver" className={btnLight} style={heading}>Sign Our Waiver</a>
             </div>

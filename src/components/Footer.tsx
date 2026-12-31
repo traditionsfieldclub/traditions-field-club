@@ -36,17 +36,10 @@ export default function Footer() {
               Come see Traditions for yourself
             </p>
             <p className="text-[#f5f2ec]/70 mt-1">
-              Complimentary tour, no cost, no commitment. Or shoot for a day from $100 per shooter.
+              Book Member for a Day from $100 per shooter. Know a member? Ask them about visiting, or <Link href="/contact" className="underline hover:text-[#f5f2ec]">contact us</Link>.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
-            <Link
-              href="/tour#book"
-              className="border-2 border-[#f5f2ec] text-[#f5f2ec] px-8 py-[10px] font-semibold tracking-wide hover:bg-[#f5f2ec] hover:text-[#162838] transition-colors rounded-lg text-center"
-              style={{ fontFamily: "var(--font-heading), serif" }}
-            >
-              Book a Tour
-            </Link>
             <Link
               href="/member-for-a-day#book"
               className="bg-[#a75235] border-2 border-[#a75235] text-[#f5f2ec] px-8 py-[10px] font-semibold tracking-wide hover:bg-[#f5f2ec] hover:border-[#f5f2ec] hover:text-[#162838] transition-colors rounded-lg text-center"

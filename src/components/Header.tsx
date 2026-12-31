@@ -102,7 +102,7 @@ export default function Header() {
             </Link>
             <div className="relative group" ref={bookRef}>
               <a
-                href="/tour#book"
+                href="/member-for-a-day#book"
                 role="button"
                 aria-haspopup="true"
                 aria-expanded={bookOpen}
@@ -123,15 +123,6 @@ export default function Header() {
               </a>
               <div className={`absolute right-0 top-full pt-2 ${bookOpen ? "block" : "hidden"} [@media(hover:hover)]:group-hover:block`}>
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden min-w-[220px]">
-                  <Link
-                    href="/tour#book"
-                    onClick={() => setBookOpen(false)}
-                    className="block px-5 py-3 text-[#162838] hover:bg-[#f5f2ec] transition-colors"
-                    style={{ fontFamily: "var(--font-heading), serif" }}
-                  >
-                    <span className="block font-bold uppercase tracking-wide text-sm">Book a Tour</span>
-                    <span className="block text-xs text-[#666666]">Complimentary, about one hour</span>
-                  </Link>
                   <Link
                     href="/member-for-a-day#book"
                     onClick={() => setBookOpen(false)}
@@ -227,15 +218,7 @@ export default function Header() {
             >
               Become A Member
             </Link>
-            <div className="grid grid-cols-2 gap-3">
-              <Link
-                href="/tour#book"
-                className="border-2 border-[#4d5c47] text-[#4d5c47] text-sm font-bold uppercase tracking-widest px-3 py-[10px] text-center hover:bg-[#4d5c47] hover:text-[#f5f2ec] transition-colors duration-200 rounded"
-                style={{ fontFamily: "var(--font-heading), serif" }}
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                Book a Tour
-              </Link>
+            <div className="grid grid-cols-1 gap-3">
               <Link
                 href="/member-for-a-day#book"
                 className="border-2 border-[#a75235] text-[#a75235] text-sm font-bold uppercase tracking-widest px-3 py-[10px] text-center hover:bg-[#a75235] hover:text-[#f5f2ec] transition-colors duration-200 rounded"

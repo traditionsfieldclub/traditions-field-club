@@ -5,7 +5,6 @@ import { Resend } from "resend";
 
 const FROM = "Traditions Field Club <admin@traditionsfieldclub.com>";
 const REPLY_TO = "admin@traditionsfieldclub.com";
-const TOUR_URL = "https://traditionsfieldclub.com/tour#book";
 const DAY_URL = "https://traditionsfieldclub.com/member-for-a-day#book";
 const SITE_URL = "https://traditionsfieldclub.com";
 const PHONE = "(843) 321-8152";
@@ -20,7 +19,6 @@ function esc(s: string) {
 
 type Button = { label: string; note: string; href: string; primary?: boolean };
 
-const TOUR_BTN: Button = { label: "Book a Tour", note: "Complimentary, about an hour. No cost, no commitment.", href: TOUR_URL };
 const DAY_BTN: Button = { label: "Book Your Day", note: "$100 Experienced, $175 Guided, per shooter. 50 targets included.", href: DAY_URL, primary: true };
 
 function buttonHtml(b: Button) {
@@ -81,9 +79,9 @@ export function contactReply(firstName: string, topic: string): AutoReply {
   const paras = [
     `Thanks, ${firstName}. We got your message and we'll be in touch within one business day.`,
   ];
-  if (topic === "membership") paras.push("We're building our founding class of 100 members, and we'd love to show you around first.");
-  paras.push("Want to see the place in the meantime?");
-  return { subject: "Thanks for reaching out to Traditions Field Club", ...layout(paras, [TOUR_BTN, DAY_BTN]) };
+  if (topic === "membership") paras.push("We're building our founding class of 100 members, and we can answer any questions before you visit.");
+  paras.push("Want to try Traditions in the meantime? Book Member for a Day, or ask a current member about visiting.");
+  return { subject: "Thanks for reaching out to Traditions Field Club", ...layout(paras, [DAY_BTN]) };
 }
 
 export function newsletterReply(): AutoReply {
@@ -93,9 +91,9 @@ export function newsletterReply(): AutoReply {
       [
         "Welcome, and thanks for signing up.",
         "We're Jim and Brian. We've lived in Bluffton and Hilton Head since 2014, and sporting clays has long been part of our lives. Traditions is the private sporting clays and outdoor club we always wanted, a scenic drive through the Lowcountry.",
-        "We'll share club news and openings now and then. When you're ready, come see it for yourself.",
+        "We'll share club news and openings now and then. When you're ready, book Member for a Day or ask a current member about Traditions.",
       ],
-      [TOUR_BTN, DAY_BTN]
+      [DAY_BTN]
     ),
   };
 }
@@ -106,9 +104,9 @@ export function membershipReply(firstName: string): AutoReply {
     ...layout(
       [
         `Thank you, ${firstName}. Jim and Brian will reach out personally within two business days to talk next steps.`,
-        "If you haven't visited yet, we'd love to show you around first.",
+        "If you haven't visited yet, we'd love to welcome you for Member for a Day.",
       ],
-      [TOUR_BTN]
+      [DAY_BTN]
     ),
   };
 }

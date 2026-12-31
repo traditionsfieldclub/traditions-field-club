@@ -142,11 +142,11 @@ export default function Home() {
             </div>
             <div className="text-center mt-10">
               <Link
-                href="/tour#book"
+                href="/member-for-a-day"
                 className="inline-block bg-[#4d5c47] text-[#f5f2ec] px-8 py-3 font-semibold tracking-wide hover:bg-[#162838] transition-colors rounded-lg"
                 style={{ fontFamily: "var(--font-heading), serif" }}
               >
-                Book a Visit
+                Member for a Day
               </Link>
             </div>
           </div>
@@ -511,11 +511,11 @@ export default function Home() {
                     Become A Member
                   </Link>
                   <Link
-                    href="/tour#book"
+                    href="/member-for-a-day"
                     className="inline-block bg-transparent border-2 border-[#4d5c47] text-[#4d5c47] px-8 py-3 font-semibold tracking-wide hover:bg-[#4d5c47] hover:text-[#f5f2ec] transition-colors rounded-lg text-center"
                     style={{ fontFamily: "var(--font-heading), serif" }}
                   >
-                    Book A Tour
+                    Member for a Day
                   </Link>
                 </div>
               </div>

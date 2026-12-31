@@ -100,7 +100,7 @@ export default function Families() {
               {[
                 {
                   title: "Visit together",
-                  body: "Book a complimentary tour and see the property as a family.",
+                  body: "Book Member for a Day and spend time on the property as a family.",
                 },
                 {
                   title: "Walk the course",
@@ -179,15 +179,15 @@ export default function Families() {
               Come out together
             </h2>
             <p className="text-[#f5f2ec] text-lg opacity-90 mb-8">
-              Book a complimentary tour and spend an afternoon on the property as a family. We would love to show you around.
+              Book Member for a Day and spend an afternoon on the property as a family. Know a member? Ask them about Traditions, or contact us.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="/tour#book"
+                href="/member-for-a-day"
                 className="inline-block bg-[#a75235] text-[#f5f2ec] px-8 py-3 font-semibold tracking-wide hover:bg-[#8e4429] transition-colors rounded-lg"
                 style={heading}
               >
-                Book a Tour
+                Member for a Day
               </a>
             </div>
           </div>
