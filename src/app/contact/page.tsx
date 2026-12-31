@@ -643,11 +643,11 @@ function ContactContent() {
                     Become a Member
                   </Link>
                   <Link
-                    href="/tour#book"
+                    href="/member-for-a-day"
                     className="inline-block border-2 border-[#a75235] text-[#a75235] px-6 py-[10px] text-center font-semibold tracking-wide hover:bg-[#a75235] hover:text-[#f5f2ec] transition-colors rounded-lg"
                     style={{ fontFamily: "var(--font-heading), serif" }}
                   >
-                    Book a Tour
+                    Member for a Day
                   </Link>
                 </div>
               </div>

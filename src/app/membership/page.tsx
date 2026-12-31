@@ -418,7 +418,7 @@ export default function Membership() {
                     $100 Experienced (no instruction) or $175 Guided (full safety and shooting instruction). Eye and ear protection are complimentary. Loaner shotguns ($30) and shells ($14 per box) are available on site.
                   </p>
                   <p className="text-sm text-[#666666] mt-1">
-                    Want to look around first? Ask for a complimentary tour. No cost, no commitment.
+                    Have questions? Ask a current member about Traditions, or <a href="/contact" className="underline">contact us</a>.
                   </p>
                 </div>
                 <div className="flex-shrink-0 flex flex-col gap-3">
@@ -428,13 +428,6 @@ export default function Membership() {
                     style={{ fontFamily: "var(--font-heading), serif" }}
                   >
                     Book your day
-                  </a>
-                  <a
-                    href="/tour#book"
-                    className="inline-block w-full md:w-auto bg-[#4d5c47] border-2 border-[#4d5c47] text-[#f5f2ec] px-8 py-3 text-center font-semibold tracking-wide hover:bg-[#162838] hover:border-[#162838] transition-colors rounded-lg"
-                    style={{ fontFamily: "var(--font-heading), serif" }}
-                  >
-                    Tour Traditions
                   </a>
                 </div>
               </div>
@@ -611,11 +604,11 @@ export default function Membership() {
                 Become a Member
               </a>
               <a
-                href="/tour#book"
+                href="/member-for-a-day"
                 className="inline-block border-2 border-[#f5f2ec] text-[#f5f2ec] px-8 py-[10px] font-semibold tracking-wide hover:bg-[#f5f2ec] hover:text-[#162838] transition-colors rounded-lg"
                 style={{ fontFamily: "var(--font-heading), serif" }}
               >
-                Book a Tour
+                Member for a Day
               </a>
             </div>
           </div>
